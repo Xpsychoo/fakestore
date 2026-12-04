@@ -9,12 +9,17 @@ export function Footer() {
           </a>
           . No real orders or payments are taken.
         </p>
-        <p>
-          Built by{" "}
-          <a href="https://ajaychoudhary.netlify.app/" className="font-medium text-ink hover:underline" target="_blank" rel="noopener noreferrer">
-            Ajay Choudhary
+        <div className="flex flex-wrap items-center gap-3">
+          <p>
+            Built by{" "}
+            <a href="https://ajaychoudhary.netlify.app/" className="font-medium text-ink hover:underline" target="_blank" rel="noopener noreferrer">
+              Ajay Choudhary
+            </a>
+          </p>
+          <a href="https://buymeachai.in/kumarajay27" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full bg-linear-to-br from-amber-400 to-orange-500 px-3.5 py-1.5 text-sm font-bold text-amber-950 shadow-sm shadow-orange-500/30 transition hover:-translate-y-px hover:shadow-md hover:shadow-orange-500/40">
+            <span aria-hidden="true">☕</span> Buy me a chai
           </a>
-        </p>
+        </div>
       </div>
     </footer>
   );
